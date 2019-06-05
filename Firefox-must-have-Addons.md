@@ -1,0 +1,1 @@
+Firefox must have Addons
