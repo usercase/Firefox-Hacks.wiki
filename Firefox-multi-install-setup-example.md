@@ -1,0 +1,1 @@
+Firefox multi install setup example
