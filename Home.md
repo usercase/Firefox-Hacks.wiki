@@ -6,3 +6,9 @@ This wiki provides help for the one facing problems or want to enhance their use
 
 **The tricks presented may be reproductible on Linux or Windows without guarantee.**
 
+## Tricks
+
+[Firefox multiple profile install setup (67 and above)](https://github.com/usercase/Firefox-Hacks/wiki/Firefox-multiple-profile-install-setup-(67-and-above))
+
+## Addons 
+Must have
