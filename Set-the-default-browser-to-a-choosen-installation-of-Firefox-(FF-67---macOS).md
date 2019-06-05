@@ -9,7 +9,8 @@ More details here :
 https://blog.nightly.mozilla.org/2019/01/14/moving-to-a-profile-per-install-architecture/
 
 ## Technical context
-- macOS 10.14.5
+The situation you have to be in : 
+- macOS 10.14.5 (probably works with any other macOS version)
 - Firefox 67 and above
 
 ## Problem
