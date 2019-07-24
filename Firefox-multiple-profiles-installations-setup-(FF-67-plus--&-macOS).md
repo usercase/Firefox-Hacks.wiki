@@ -1,9 +1,9 @@
-## Needed
+## Technical context
+The situation you have to be in :
+- macOS 10.14.5 (probably works with any other macOS version)
 - Firefox 67 and above
-- macOS 
 
 Let's say you want 3 separated installs of FF : 
-
 1. `Firefox.app` for your personal use
 2. `Firefox-pro.app` for work
 3. `Firefox-video.app` for wathing video online
