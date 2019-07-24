@@ -1,3 +1,7 @@
+## Needed
+- Firefox 67 and above
+- macOS 
+
 Let's say you want 3 separated installs of FF : 
 
 1. `Firefox.app` for your personal use
