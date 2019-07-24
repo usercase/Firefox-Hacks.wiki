@@ -21,15 +21,17 @@ On macOS, you can change the icons of an application. Icon size should be 512 pi
 2. Follow this guide : https://www.idownloadblog.com/2014/07/16/how-to-change-app-icon-mac/
 
 ## Sync between device
-Let's say you have two mac. You want to sync the install `Firefox-pro.app` on your iMac with the install you have on a Macbook called `Firefox-work.app` (for syncing the name of app is not important). You must create a Firefox account with a specific email address like this : 
+Let's say you have two mac. You want to sync the install `Firefox-pro.app` on your iMac with the install you have on a Macbook called `Firefox-work.app` (for syncing the name of the app is not important). You must create a Firefox account with a specific email address used only for that syncing. 
 
-- Firefox account 1 for personal use : name.lastname@host.com for :
+Let's see that with our example : 
+
+- Firefox account 1 for personal use with email_1@address.com for :
   - `Firefox.app` on iMac
   - `Firefox.app` on Macbook
-- Firefox account 2 for work : name.lastname-pro@host.com for : 
+- Firefox account 2 for work with email_2@address.com for : 
   - `Firefox-pro.app` on iMac 
   - `Firefox-work.app` on Macbook
-- Firefox account 3 for watching videos : name.lastname-fun@host.com for 
+- Firefox account 3 for watching videos with email_3@address.com for : 
   - `Firefox-video.app` on iMac 
   - `Firefox-video.app` on Macbook
 
