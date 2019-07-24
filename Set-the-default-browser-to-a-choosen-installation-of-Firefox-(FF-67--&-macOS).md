@@ -35,3 +35,11 @@ If the links are openning in the wrong install of FF
 And your links are opening the wrong FF install just repeat the step 1. and 2. with this specific app.
 
 This solution works even if you have 10 installs of FF on your Mac.
+
+## Firefox Update 
+When Firefox automatically update, you are going to loose your default browser. The first FF install to update will become the new default browser.
+
+To avoid that, just make sure your default install has auto-update ON. The other installs will have auto-update OFF.
+
+## Remark
+You may notice in `System Preferences > General > Default web browser` the wrong name of the install. Don't worry, macOS is having problem displaying the right install. If you followed the instrcutions above, you are good.
