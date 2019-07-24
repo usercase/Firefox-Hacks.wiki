@@ -6,7 +6,7 @@ For example, you can find in your `/Applications` folder :
 2. `Firefox-pro.app` for work
 3. `Firefox-video.app` for wathing video online
 
-**NB : Of course, you have to rename the app file to be able to enjoy this new feature**
+If you want to know how to create separated installs of FF on your mac, please read this [page](https://github.com/usercase/Firefox-Hacks/wiki/Firefox-multiple-profile-installation-setup-(67-and-above))
 
 More details here : 
 https://blog.nightly.mozilla.org/2019/01/14/moving-to-a-profile-per-install-architecture/
@@ -24,7 +24,7 @@ The main issue is macOS, you have multiple installs of FF, it can't find the one
 
 macOS seems to choose the last installation of FF in `/Applications` folder.
 
-If the links are openning in the wrong install of FF
+If the links are opening in the wrong install of FF
 
 1. Move this specific app (A) file from `/Applications` to somewhere else (example: `/Users/<You>/`)
 
